@@ -1,8 +1,8 @@
 ---
 title: Big Sister Puzzle
 category: Gifts
-status: Draft
-material: Not recorded
+status: Working
+material: Basswood 3 mm
 operation: Engrave + Cut
 tags: [puzzle, gift, announcement, big-sister, kids]
 summary: 24-piece jigsaw puzzle that reveals "You're going to be a big Sister!" with flowers and hearts, 193 × 290 mm.
@@ -12,7 +12,7 @@ summary: 24-piece jigsaw puzzle that reveals "You're going to be a big Sister!" 
 
 ![Layout](images/layout.png)
 
-*Layout rendered from the LightBurn file. Red: puzzle cut lines. Black: text fill. Blue: flower and heart outlines.*
+*Layout rendered from the LightBurn file (a photo of the finished puzzle is still to come). Red: puzzle cut lines. Black: text fill. Blue: flower and heart outlines.*
 
 A pregnancy announcement for an older sibling: a jigsaw puzzle that spells out *"You're going to be a big Sister!"* once it's put together. The text is in Lucida Handwriting, with outlined flowers and hearts down the right side and along the bottom.
 
@@ -37,8 +37,8 @@ The text is saved as editable text, so you can change the wording in LightBurn, 
 
 | Item | Value |
 |------|-------|
-| Material | Not recorded |
-| Size / thickness | Needs a sheet at least 194 × 290 mm |
+| Material | Basswood |
+| Size / thickness | 3 mm thick, sheet at least 194 × 290 mm |
 | Supplier | Not recorded |
 | Prep | Not recorded |
 
@@ -58,8 +58,9 @@ The file is set to run its layers in this order, and to cut inner shapes before 
 
 1. Secure the sheet flat, frame the job, and run all three layers in one job. The engraving runs first and the cut runs last.
 2. Check that the cut went all the way through before you move the sheet. If it didn't, run the C00 layer again on its own.
-3. Not recorded yet: cleanup and finish, such as removing scorch marks or applying a sealer or paint.
+3. Sand the pieces with 220-grit to remove scorch marks and fuzz from the cut edges.
+4. Paint.
 
 ## Notes & Revision History
 
-- **v1.0** (2026-11-20): first version added to the repo.
+- **v1.0** (2026-11-20): first version added to the repo. Cut in 3 mm basswood with these settings, then sanded (220) and painted. Photo still to come.

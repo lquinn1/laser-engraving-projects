@@ -12,7 +12,7 @@ Laser engraving and cutting projects: LightBurn files, artwork, materials and th
 
 | Project | Description | Material | Status | Tags |
 |-------|-------------|----------|--------|------|
-| [Big Sister Puzzle](projects/big-sister-puzzle/README.md) | 24-piece jigsaw puzzle that reveals "You're going to be a big Sister!" with flowers and hearts, 193 × 290 mm. | Not recorded | Draft | `puzzle` `gift` `announcement` `big-sister` `kids` |
+| [Big Sister Puzzle](projects/big-sister-puzzle/README.md) | 24-piece jigsaw puzzle that reveals "You're going to be a big Sister!" with flowers and hearts, 193 × 290 mm. | Basswood 3 mm | Working | `puzzle` `gift` `announcement` `big-sister` `kids` |
 
 ### Home
 
