@@ -1,0 +1,16 @@
+# LightBurn projects are XML; keep line endings untouched so LightBurn opens them cleanly
+*.lbrn  -text
+*.lbrn2 -text
+
+# Artwork and images
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.bmp   binary
+*.tif   binary
+*.tiff  binary
+*.pdf   binary
+*.ai    binary
+*.eps   binary
+*.dxf   -text
+*.svg   -text
