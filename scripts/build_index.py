@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """Rebuild the model index in the root README.md.
 
 Scans projects/<name>/README.md, reads the YAML-style front matter at the top

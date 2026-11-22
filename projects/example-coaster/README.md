@@ -37,6 +37,10 @@ A round slate coaster with an engraved monogram.
 |-------|-----------|-----------|--------------|--------|----------------|-------|
 | 00 | Fill | — | — | 1 | — | Placeholder values |
 
+## License
+
+Repository default: project files and docs are [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (credit required, no commercial use, remixes keep the license). See the repository [`LICENSE`](../../LICENSE).
+
 ## Notes & Revision History
 
 - **v1.0** — Initial example.

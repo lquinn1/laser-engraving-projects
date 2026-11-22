@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Render a LightBurn .lbrn2 file to a PNG preview and print each layer's size.
 
 Usage:  python3 scripts/render_lbrn.py project.lbrn2 preview.png

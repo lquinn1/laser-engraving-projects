@@ -50,4 +50,10 @@ scripts/
 
 ## License
 
-TBD — add a `LICENSE` file if you plan to share these publicly. Check the license of any artwork you didn't create.
+Unless a project folder has its own `LICENSE.md`:
+
+- **Projects and docs** (LightBurn/SVG/DXF files, READMEs, settings, photos): [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Free to cut, modify and share with credit, **no commercial use**, and remixes keep the same license.
+- **Code** (`scripts/` and any generator code): **MIT**.
+- Third-party artwork, fonts, logos and trademarks aren't covered. Check their licenses before using or sharing them.
+
+See [`LICENSE`](LICENSE).

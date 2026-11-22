@@ -46,6 +46,10 @@ Machine, lens and air assist used for these settings: —
 1. Step one (e.g. place material, frame, run).
 2. Step two (e.g. remove masking, clean, seal or finish).
 
+## License
+
+Repository default: project files and docs are [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (credit required, no commercial use, remixes keep the license). If this uses someone else's artwork or design, add a `LICENSE.md` with its license and credit instead. See the repository [`LICENSE`](../../LICENSE).
+
 ## Notes & Revision History
 
 - **v1.0** (YYYY-MM-DD) — Initial version.

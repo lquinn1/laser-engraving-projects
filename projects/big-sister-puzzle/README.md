@@ -61,6 +61,10 @@ The file is set to run its layers in this order, and to cut inner shapes before 
 3. Sand the pieces with 220-grit to remove scorch marks and fuzz from the cut edges.
 4. Paint.
 
+## License
+
+Repository default: project files and docs are [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (credit required, no commercial use, remixes keep the license). See the repository [`LICENSE`](../../LICENSE).
+
 ## Notes & Revision History
 
 - **v1.0** (2026-11-20): first version added to the repo. Cut in 3 mm basswood with these settings, then sanded (220) and painted. Photo still to come.
